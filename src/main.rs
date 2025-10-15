@@ -21,7 +21,7 @@ struct AppState{
 #[derive(Debug,Default)]
 struct TodoItem{
     is_done: bool,
-    description: String,
+    description: String ,
 }
 enum FormAction{
     None,
