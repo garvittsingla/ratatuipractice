@@ -1,5 +1,4 @@
 # Ratatui Practice — Simple Todo List TUI
-Here is the demo (displayed if `demo.gif` exists at the repository root):
 
 ![Demo of the app](./demo.gif)
 
